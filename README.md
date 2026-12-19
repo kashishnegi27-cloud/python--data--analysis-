@@ -5,7 +5,7 @@ Hello! I am learning Python and Data Analysis, Machine learning (ML)and Artifici
 
 This repository contains my practice work, learning notes, and projects.
 
-## Skills I Leaned 
+## Skills I Learned 
 - Python
 - NumPy
 - Pandas
