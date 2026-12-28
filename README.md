@@ -1,7 +1,7 @@
 # Python, Data Analysis & AI/ML Projects
 
 ## About
-I am learning Python, Data Analysis and AI/ML. This repository contains my learning projects and practical work.
+I am learning Python, Data Analysis and AI/ML. This repository is a collection of my learning journey, practice work and projects.
 
 ## Skills & Tools
 - Python
@@ -14,22 +14,16 @@ I am learning Python, Data Analysis and AI/ML. This repository contains my learn
 - Tableau
 - SQL (Basic)
 
-## Projects
-
-### 1. COVID-19 Data Analysis in India
-- Analysed COVID-19 data using Python.
-- Performed data cleaning and exploratory data analysis.
-- Created visualizations using Matplotlib and Seaborn.
-
-### 2. HR Analytics Dashboard
-- Created an HR Analytics dashboard using Tableau.
-- Explored employee data through visualizations.
-- Uploaded the packaged Tableau workbook.
+## My Work
+This repository will be updated regularly with new projects, practice work and learning experiments as I continue improving my skills.
 
 ## Learning Goals
 - Improve Python and Data Analysis skills.
 - Learn Machine Learning and AI.
 - Build more practical projects.
+
+## Career Interest
+Business Analytics, Data Analysis and AI/ML.
 
 ## About Me
 I am a B.Com student interested in Data Analysis, Business Analytics and AI/ML.
